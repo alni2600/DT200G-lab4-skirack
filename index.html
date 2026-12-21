@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <!-- Webbplatsens titel -->
+    <title>Skirack</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Krona+One&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <header>
+        <div class="red-header"></div>
+
+        <div class="white-header">
+             <!-- logotypen -->
+            <a href="index.html"><img src="images/logo.png" alt="Startsida" id="logotyp"></a>
+            <p class="p0 m0">SKIRACK</p>
+           
+            <div id="header-right">
+                <!-- Kundvagn -->
+                <a href="cart.html" class="text-deco-none flex-center"><img src="images/cart-black.svg" alt="" class="icon-30px"></a>
+                <!-- hamburgermenyn -->
+                <a id="burger-menu" class="p0 m0"><img src="images/menu-black.svg" alt="menu-icon" class="icon-40px"></a> 
+        </div>
+        </div>
+
+        <div class="red-header"></div>
+       
+        <!-- nav-lista som döljs i mobilvy -->
+        <nav>
+            <ul id="nav-ul">
+                <li class="current-page"><a href="in'.html" class="text-deco-none flex-center fw600"><img src="images/home-black.svg" alt="">Start</a></li>
+                <li><a href="products.html" class="text-deco-none flex-center fw200"><img src="images/box-black.svg" alt="">Produkter</a></li>
+                <li><a href="cart.html" class="text-deco-none flex-center fw200"><img src="images/cart-black.svg" alt="">Varukorg</a></li>
+                <li><a href="about-us.html" class="text-deco-none flex-center fw200"><img src="images/info-black.svg" alt="">Om oss</a></li>
+                <li><a href="contact.html" class="text-deco-none flex-center fw200"><img src="images/phone-black.svg" alt="">Kontakt</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+
+    <main>  
+        <section id="hero-section">
+            <picture>
+                <source type="image/avif"
+                    srcset="images/hero-400.avif 400w, 
+                        images/hero-800.avif 800w, 
+                        images/hero-2000.avif 2000w">
+
+                <img src="images/hero-400.jpg" 
+                    id="hero"
+                    srcset="images/hero-400.jpg 400w,
+                                images/hero-800.jpg 800w,
+                                images/hero-2000.jpg 2000w"
+                    alt="Skirack på snö med tre par längdskidor i"
+                        sizes="(max-width: 870px) 100vw, 50vw" >
+                </picture>
+
+                 <h1 class="hero-text uppercase m0">Skirack</h1>
+        </section>
+        
+        <section class="page-section">
+            <h2>Våra favoriter</h2>
+        </section>
+       
+    </main>
+
+    <footer>
+        <div class="flex-column">    
+            <p class="p0 m0">Skirack - handtillverkad i Åre</p>
+        </div>
+
+        <div class="flex-row space-between gap1">
+                <a href="about-us.html">Om Skirack</a>
+                <a href="contact.html">Kontakt</a>
+        </div>
+
+    </footer>
+    
+</body>
+</html>
