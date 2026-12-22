@@ -26,7 +26,7 @@
         <div class="white-header">
              <!-- logotypen -->
             <a href="index.html"><img src="images/logo.png" alt="Startsida" id="logotyp"></a>
-            <p>SKIRACK</p>
+            <p class="pm0">SKIRACK</p>
            
             <div id="header-right">
                 <!-- Kundvagn -->
@@ -57,20 +57,22 @@
                 <source type="image/avif"
                     srcset="images/hero-400.avif 400w, 
                         images/hero-800.avif 800w, 
-                        images/hero-2000.avif 2000w">
+                        images/hero-2000.avif 2000w"
+                        sizes="100vw">
 
                 <img src="images/hero-400.jpg" 
                     id="hero-img" 
                     srcset="images/hero-400.jpg 400w,
                                 images/hero-800.jpg 800w,
                                 images/hero-2000.jpg 2000w"
-                    alt="Skirack på snö med tre par längdskidor i">
+                    alt="Skirack på snö med tre par längdskidor i"
+                    sizes="100vw">
             </picture>
 
             <h1 class="hero-text">SKIRACK</h1>
         </section>
         
-        <h2 class="page-section">Våra favoriter</h2>
+        <h2 id="vara-favoriter">Våra favoriter</h2>
         <section class="page-section-cards">
             
             <div class="product-card">
@@ -79,14 +81,14 @@
                         srcset="images/skirack-frilagd-300.webp 300w, 
                         images/skirack-frilagd-400.webp 400w, 
                         images/skirack-frilagd-800.webp 800w"
-                        sizes="(max-width: 400px) 100vw, 300px">
+                        sizes="(max-width: 400px)">
 
                     <img src="images/skirack-frilagd-300.png"  class="card-img"
                         srcset="images/skirack-frilagd-300.png 300w,
                         images/skirack-frilagd-400.png 400w,
                         images/skirack-frilagd-800.png 800w"
                         alt="Skirack, en vit och röd skidhållare för längdskidor"
-                        sizes="(max-width: 400px) 100vw, 300px">
+                        sizes="(max-width: 400px)">
                 </picture>
                 <p>Skirack skidhållare. För upp till 5 par längdskidor. Ihopfällbar. Tillverkad i Åre.</p>
                 <p class="price">1499:-</p>
@@ -99,16 +101,15 @@
                         srcset="images/skirack-mini-300.webp 300w, 
                         images/skirack-mini-400.webp 400w, 
                         images/skirack-mini-800.webp 800w"
-                        sizes="(max-width: 400px) 100vw, 300px">
+                        sizes="(max-width: 400px)">
 
                     <img src="images/skirack-mini-300.png"  
                         class="card-img"
                         alt="Skirack, en vit och röd skidhållare för längdskidor"
-                        width="300"
                         srcset="images/skirack-mini-300.png 300w,
                         images/skirack-mini-400.png 400w,
                         images/skirack-mini-800.png 800w"
-                        sizes="(max-width: 400px) 100vw, 300px"
+                        sizes="(max-width: 400px)"
                         >
                 </picture>
                 <p>Skirack skidhållare Small. För upp till 5 par längdskidor. Ihopfällbar. Tillverkad i Åre.</p>
@@ -128,7 +129,7 @@
     </main>
 
     <footer>   
-        <p>Skirack - handtillverkad i Åre</p>
+        <p class="pm0">Skirack - handtillverkad i Åre</p>
         
         <div>
             <a href="about-us.html">Om Skirack</a>

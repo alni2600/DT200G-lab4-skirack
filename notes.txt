@@ -1,0 +1,5 @@
+Hur får bilderna i produktkorten mer responsiva neråt i storlek? 
+
+Hur få hero-bilden max 400px hög men fortfarande täcker hela bredden?
+
+Hur få prisen i produktkorten till höger?

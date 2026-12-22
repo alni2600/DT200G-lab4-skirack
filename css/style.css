@@ -66,12 +66,12 @@ p {
 }
 
 h1{
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     padding-bottom: 0;
 }
 
 h2, h3 {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     padding: 0.3rem 0.3rem 0.3rem 0;
 }
 
@@ -152,10 +152,7 @@ h2, h3 {
 }
 
 #hero-img {
-    max-height: 400px;
     object-fit: cover;
-    display: block;
-    width: 100%;
 }
 
 #hero-section{
@@ -163,6 +160,11 @@ h2, h3 {
     position: relative;
     width: 100%;
     justify-content: center;
+}
+
+/* fick inte önskad funktion ????? */
+#hero-section picture {
+        width: 100%;
 }
 
 .hero-text{
@@ -175,6 +177,7 @@ h2, h3 {
 
 .page-section-cards {
     display: grid;
+    /* responsiv grid, antalet kolumner och bredden på dem anpassas */
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     padding: 1.5rem;
 }
@@ -182,7 +185,8 @@ h2, h3 {
 .page-section{
     display: flex;
     flex-direction: column;
-    padding: 1rem;
+    padding: 2rem;
+    gap: 1rem;
 }
 
 .product-card{
@@ -202,7 +206,7 @@ h2, h3 {
 }
 
 .card-img {
-    width: 300px;
+    max-width: 400px;
 }
 
 
@@ -230,6 +234,10 @@ h2, h3 {
     width: 300px;
 }
 
+#vara-favoriter {
+    padding: 4rem 0 0 2rem;
+}
+
 /* ==================
   CLASSES - EGENSKAPER
 ===================== */
@@ -244,9 +252,15 @@ h2, h3 {
     width: auto;
 }
 
+.pm0 {
+    padding: 0;
+    margin: 0;
+}
+
 @media (min-width: 550px) {
     #header-right {
-        gap: 1.5rem;
+        gap: 2rem;
+        padding-right: 2rem;
     }
 
     .hero-text{
@@ -258,5 +272,6 @@ h2, h3 {
     footer {
         flex-direction: row;
         justify-content: space-evenly;
+        align-items: center;
     }
 }
