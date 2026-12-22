@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <!-- Webbplatsens titel -->
+    <title>Produkter</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Krona+One&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <header>
+        <div class="red-header"></div>
+
+        <div class="white-header">
+             <!-- logotypen -->
+            <a href="index.html"><img src="images/logo.png" alt="Startsida" id="logotyp"></a>
+            <p class="pm0">SKIRACK</p>
+           
+            <div id="header-right">
+                <!-- Kundvagn -->
+                <a href="cart.html"><img src="images/cart-black.svg" alt="" class="icon-30px"></a>
+                <!-- hamburgermenyn -->
+                <a id="burger-menu"><img src="images/menu-black.svg" alt="menu-icon" class="icon-40px"></a> 
+            </div>
+        </div>
+
+        <div class="red-header"></div>
+       
+        <!-- nav-lista som döljs i mobilvy -->
+        <nav>
+            <ul id="nav-ul">
+                <li><a href="index.html"><img src="images/home-black.svg" alt="">Start</a></li>
+                <li class="current-page"><a href="products.html"><img src="images/box-black.svg" alt="">Produkter</a></li>
+                <li><a href="cart.html"><img src="images/cart-black.svg" alt="Varukorg">Varukorg</a></li>
+                <li><a href="about-us.html"><img src="images/info-black.svg" alt="">Om oss</a></li>
+                <li><a href="contact.html"><img src="images/phone-black.svg" alt="">Kontakt</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+
+    <main>  
+        <ul class="breadcrumbs">
+            <li><a href="index.html">Start</a></li>
+            <li>Produkter</li> 
+        </ul>
+        
+        <h1 class="pl2">Produkter</h1>
+
+        <section class="page-section-cards">
+            
+            <div class="product-card">
+                <picture>
+                    <source type="image/webp"
+                        srcset="images/skirack-frilagd-300.webp 300w, 
+                        images/skirack-frilagd-400.webp 400w, 
+                        images/skirack-frilagd-800.webp 800w"
+                        sizes="(max-width: 400px)">
+
+                    <img src="images/skirack-frilagd-300.png"  class="card-img"
+                        srcset="images/skirack-frilagd-300.png 300w,
+                        images/skirack-frilagd-400.png 400w,
+                        images/skirack-frilagd-800.png 800w"
+                        alt="Skirack, en vit och röd skidhållare för längdskidor"
+                        sizes="(max-width: 400px)">
+                </picture>
+                <h3>Skirack skidhållare</h3>
+                <p>För upp till 5 par längdskidor. Ihopfällbar. Tillverkad i Åre.</p>
+                <p class="price">1499:-</p>
+                <a href="skirack.html" class="red-buttons">Till produkten</a>
+            </div>
+
+            <div class="product-card">
+                <picture>
+                    <source type="image/webp"
+                        srcset="images/skirack-mini-300.webp 300w, 
+                        images/skirack-mini-400.webp 400w, 
+                        images/skirack-mini-800.webp 800w"
+                        sizes="(max-width: 400px)">
+
+                    <img src="images/skirack-mini-300.png"  
+                        class="card-img"
+                        alt="Skirack, en vit och röd skidhållare för längdskidor"
+                        srcset="images/skirack-mini-300.png 300w,
+                        images/skirack-mini-400.png 400w,
+                        images/skirack-mini-800.png 800w"
+                        sizes="(max-width: 400px)"
+                        >
+                </picture>
+                <h3>Skirack skidhållare Small</h3>
+                <p>För upp till 5 par längdskidor. Ihopfällbar. Tillverkad i Åre.</p>
+                <p class="price">1399:-</p>
+                <a href="skirack-small.html" class="red-buttons">Till produkten</a>
+            </div>
+
+            <div class="product-card">
+                <picture>
+                    <source type="image/webp"
+                        srcset="images/torkstall-400.webp 400w, 
+                        images/torkstall-800.webp 800w"
+                        sizes="(max-width: 400px)">
+
+                    <img src="torkstall-400.png"  
+                        class="card-img"
+                        alt="en rosa torkställning med sex armar som står på en platta"
+                        srcset="images/torkstall-400.png 400w,
+                        images/torkstall-800.png 800w"
+                        sizes="(max-width: 400px)"
+                        >
+                </picture>
+                <h3>Bladder Drying Stand</h3>
+                <p>Torkställ för vätskeblåsor och soft flasks.</p>
+                <p class="price">249:-</p>
+                <a href="drying-rack-pink.html" class="red-buttons">Till produkten</a>
+            </div>
+
+            <div class="product-card">
+                <picture>
+                    <source type="image/webp"
+                        srcset="images/torkstall2-400.webp 400w, 
+                        images/torkstall2-800.webp 800w"
+                        sizes="(max-width: 400px)">
+
+                    <img src="images/torkstall2-400.png"  
+                        class="card-img"
+                        alt="en gul cirkel som det skjuter upp tre armar från samt en tratt och en krok"
+                        srcset="images/torkstall2-400.png 400w,
+                        images/torkstall2-800.png 800w"
+                        sizes="(max-width: 400px)"
+                        >
+                </picture>
+                <h3>Softflask torkställ</h3>
+                <p>Ett smart torkställ för softflasks och vätskeblåsor med tratt och hållare.</p>
+                <p class="price">299:-</p>
+                <a href="drying-rack-round.html" class="red-buttons">Till produkten</a>
+            </div>
+
+            <div class="product-card">
+                <picture>
+                    <source type="image/webp"
+                        srcset="images/tillbehor-400.webp 400w, 
+                        images/tillbehor-800.webp 800w"
+                        sizes="(max-width: 400px)">
+
+                    <img src="images/tillbehor-400.png"  
+                        class="card-img"
+                        alt="tre plast-armar och tre hållare till armarna."
+                        srcset="images/tillbehor-400.png 400w,
+                        images/tillbehor-800.png 800w"
+                        sizes="(max-width: 400px)"
+                        >
+                </picture>
+                <h3>Torkställ tillbehör</h3>
+                <p>Extra armar till Softflask torkställ.</p>
+                <p class="price">99:-</p>
+                <a href="extras.html" class="red-buttons">Till produkten</a>
+            </div>
+
+        </section>
+
+       
+    </main>
+
+    <footer>   
+        <p class="pm0">Skirack - handtillverkad i Åre</p>
+        
+        <div>
+            <a href="about-us.html">Om Skirack</a>
+            <a href="contact.html">Kontakt</a>
+        </div>
+    </footer>
+    
+</body>
+</html>
