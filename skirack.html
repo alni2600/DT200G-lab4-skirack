@@ -8,8 +8,9 @@
     <link rel="stylesheet" href="css/style.css">
     <!-- JavaScript -->
     <script src="js/main.js" defer></script>
+    <script src="js/product-img.js" defer></script>
     <!-- Webbplatsens titel -->
-    <title>Produkter</title>
+    <title>Skirack skidhållare</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,32 +58,71 @@
             <li><a href="products.html">Produkter</a></li> 
             <li>Skirack Skidhållare</li>
         </ul>
-        
-        <h1 class="pl2">Skirack Skidhållare</h1>
 
-        <section class="page-section-cards">
-            
-            <div class="product-card">
-                <picture>
-                    <source type="image/webp"
-                        srcset="images/skirack-frilagd-300.webp 300w, 
-                        images/skirack-frilagd-400.webp 400w, 
-                        images/skirack-frilagd-800.webp 800w"
-                        sizes="(max-width: 400px)">
+        <section class="page-section">
 
-                    <img src="images/skirack-frilagd-300.png"  class="card-img"
-                        srcset="images/skirack-frilagd-300.png 300w,
-                        images/skirack-frilagd-400.png 400w,
-                        images/skirack-frilagd-800.png 800w"
-                        alt="Skirack, en vit och röd skidhållare för längdskidor"
-                        sizes="(max-width: 400px)">
-                </picture>
-                <h3>Skirack skidhållare</h3>
-                <p>För upp till 5 par längdskidor. Ihopfällbar. Tillverkad i Åre.</p>
-                <p class="price">1499:-</p>
-                <a href="#" class="red-buttons">Till produkten</a>
+            <picture>
+                <source type="image/webp"
+                    srcset="images/skirack-frilagd-300.webp 300w, 
+                    images/skirack-frilagd-400.webp 400w, 
+                    images/skirack-frilagd-800.webp 800w"
+                    sizes="(max-width: 400px)">
+
+                <img src="images/skirack-frilagd-300.png"  
+                    class="card-img"
+                    srcset="images/skirack-frilagd-300.png 300w,
+                    images/skirack-frilagd-400.png 400w,
+                    images/skirack-frilagd-800.png 800w"
+                    alt="Skirack, en vit och röd skidhållare för längdskidor"
+                    sizes="(max-width: 400px)">
+            </picture>
+
+            <div class="project-images">
+                <img src="images/arrow-left.svg" alt="bläddra vänster bland bilderna">
+                <div class="gallery">
+                    <img src="images/sr2-100.jpg" alt="skirack skidhållare i inomhusmiljö" class="gallery-item">
+                </div>
+                <div class="gallery">
+                    <img src="images/sr2-100.jpg" alt="ett modernt och fräscht kök med vita luckor och rostfritt kylskåp" class="gallery-item"> 
+                </div>
+                <div class="gallery">
+                    <img src="images/sr2-100.jpg" alt="en nybyggd bastu med runt bastuaggregat och en bastulav" class="gallery-item">
+                </div>
+                <div class="gallery">
+                    <img src="images/sr2-100.jpg" alt="ett modernt och fräscht litet vitt sovrum med en platsbyggd våningssäng" class="gallery-item">
+                </div>
+                <img src="images/arrow-right.svg" alt="bläddra höger bland bilderna">
             </div>
 
+            <!-- Modal, öppna stor bild -->
+            <div id="gallery-modal" class="modal">
+                <span class="close" id="closeModalButton">x</span>
+                <!-- validation error om jag inte hade src eller skrev src="", därför är src nu en tom pixel -->
+                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" class="modal-content" id="modal-image" alt="förstorad bild">
+                
+                <a class="arrows" id="arrow-left"><img src="images/arrow-left.svg" alt="" ></a>
+                <a class="arrows" id="arrow-right"><img src="images/arrow-right.svg" alt="" ></a>
+            </div>
+
+            <h1>Skirack Skidhållare</h1>
+            <p class="price">1499:-</p>
+            <button class="red-buttons">Lägg i varukorgen</button>
+         
+            <p>Med skirack kan du enkelt bära fem par skidor på samma hållare.</p>
+            <p>Hållaren kan enkelt plockas isär så att den blir platt och tar minimalt förvaringsutrymme. </p>
+            <p>Alla Skiracks är handtillverkade i Åre och håller hög kvalitet. Oavsett hur många skidor du bär är hållaren perfekt balanserad. </p>
+
+            <div>
+                <button class="spec-boxes">
+                    <p class="pm0 spec-heading">Specifikationer</p>
+                    <img class="icon-40px" src="images/arrow-down-black.svg" alt="Utöka rutan för mer information om specifikationer">
+                </button>
+
+                <button class="spec-boxes">
+                    <p class="pm0 spec-heading">Frakt och retur</p>
+                    <img class="icon-40px" src="images/arrow-down-black.svg" alt="Utöka rutan för mer information om specifikationer">
+                </button>
+            </div>
         </section>
 
     </main>

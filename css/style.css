@@ -239,6 +239,20 @@ h2, h3 {
     width: 300px;
 }
 
+.spec-boxes {
+    display: flex;
+    border: 2px solid black;
+    padding: 0.5rem 1rem;
+    align-items: center;
+    justify-content: space-between;
+    width: 300px;
+    flex-wrap: wrap;
+}
+
+.spec-heading {
+    width: auto;
+}
+
 .breadcrumbs {
     list-style: none;
     display: inline-flex;
@@ -272,6 +286,138 @@ ul.breadcrumbs li a:hover, ul.breadcrumbs li a:focus {
 #vara-favoriter {
     padding: 4rem 0 0 2rem;
 }
+
+.project-images {
+    /* anger hur bilderna organiseras/visas */
+    display: grid;
+    /* responsiv grid, antalet kolumner och bredden på dem anpassas */
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1em;
+    padding: 1em 1em 2em 1em;
+    position: relative;
+}
+
+.gallery-item {
+    /* alla bilder får samma storlek, behåller proportionerna och klipper bort överflöd */
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* separat för index-html eftersom jag inte vill ha muspekaren som pekande finger på dem (de här är ju inte klickbara förutom "Se mer" */
+.gallery-item-index {
+    /* alla bilder får samma storlek, behåller proportionerna och klipper bort överflöd */
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+ .gallery-item:hover,
+ .gallery-item:focus {
+     /* musen blir pekande finger */
+     cursor: pointer;
+     border: 10px, solid, var(--accent-color);
+ }
+
+.gallery {
+    display: block;
+}
+
+
+.modal {
+    /* så att modalen som default inte är synlig */
+     display: none;
+     /* så att bilden alltid hamnar på samma ställe, även vid scrollning */
+     position: fixed;
+     /* så att modal-bilden alltid hamnar överst */
+     z-index: 10;
+    /* topposition, eftersom position: fixed; */
+     padding-top: 100px;
+    /* sätter en mörk toning på hela bakgrunden så att bilden framtäder tydligare */
+     background-color: rgba(255, 255, 255, 0.8);
+     /* specificerar att det mörka mönstret ska börja helt överst, helt till vänster */
+     left: 0;
+     top: 0;
+    /* specificerar att det mörka ska täcka hela skärmen */
+     width: 100%;
+     height: 100%;
+     /* lägger till scroll inne i modulen om det skulle behövas */
+     overflow: auto;
+ }
+
+ .modal-content {
+    /* gör att modal-bilden blir max 90% av skärmen */
+     margin: auto;
+     display: block;
+     max-width: 90%;
+     max-height: 90%;
+ }
+
+ .close {
+    /* stänings"knappen" (som är ett x) */
+     position: absolute;
+     top: 15px;
+     right: 35px;
+     color: #000;
+     font-size: 50px;
+     font-weight: bold;
+     width: 80px;
+ }
+
+.arrows {
+    position: absolute;
+    cursor: pointer;
+    top: 40%;
+    padding: 16px;
+    margin-top: -50px;
+
+}
+
+ /* när muspekaren hovrar över blir det grön bakgrund */
+
+.arrows:hover, .arrows:focus,
+ .close:hover, .close:focus{
+    background-color: var(--red);
+    border-radius: 10px;
+}
+
+ #arrow-left{
+    left: 20px;
+ }
+
+ #arrow-right {
+    right: 20px;
+ }
+
+#last-gallery-container {
+     /* gör att texten kan lägga sig i rutan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#last-gallery-a {
+     /* Gör att texten "flyter" på sista bilden */
+    position: absolute;
+    /* Gör att h1 helt säkert hamnar överst */
+    z-index: 5;
+    color: white;
+    font-family: oswald, sanf-serif;
+    font-weight: 700;
+    font-size: 1.5em;
+    /* gör ytterligare toning bakom länktexten */
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 0.1em 0.5em 0.2em 0.5em;
+    border-radius: 5px;
+
+}
+
+#last-gallery-img {
+    /* sänker ljusstyrkan på bilden för att öka kontrasten mot länken */
+    filter: brightness(0.5);
+}
+
 
 /* ==================
   CLASSES - EGENSKAPER
